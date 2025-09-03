@@ -1,0 +1,5 @@
+/target
+.env
+/src/data/clients.csv
+/src/data/teams.csv
+/src/data/tickets.csv
